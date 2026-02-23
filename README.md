@@ -26,4 +26,5 @@ This C++ project is a Digital Attendance System designed for hour-based lectures
 - Text editor (e.g., Visual Studio Code)
  
  ## Author
- - Fiavor Emmanuel -01242442D
+ - Azombli Emmanuel - 01241404D
+
